@@ -46,8 +46,9 @@ const ShopContextWrapper = (props) => {
 
         if (accessToken) {
             try {
-                await axios.post(`${backendURL}/api/cart/add`, { itemId, size, quantity }, { headers: { accessToken } })
                 toast.success("Added to cart");
+                await axios.post(`${backendURL}/api/cart/add`, { itemId, size, quantity }, { headers: { accessToken } })
+
             } catch (error) {
                 console.log(error);
                 toast.error(error.message)
