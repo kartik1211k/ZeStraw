@@ -1,10 +1,12 @@
 import { useContext } from "react"
 import { ShopContext } from "../context/ShopContext"
 import { Link } from "react-router-dom"
+import { useTranslation } from "react-i18next"
 
 
 const ProductItem = ({ id, name, image, price }) => {
 
+    const { t } = useTranslation()
     const { currency, addToCart, products } = useContext(ShopContext)
     const product = products.find(p => p._id === id)
 
@@ -59,14 +61,14 @@ const ProductItem = ({ id, name, image, price }) => {
                         <span className="text-xl font-bold text-[#2A3C24]">
                             {currency}{product?.sizes?.[0].price}
                         </span>
-                        <span className="text-xs text-gray-500">Set of {product?.sizes?.[0].size}</span>
+                        <span className="text-xs text-gray-500">{t("product.setOf", { size: product?.sizes?.[0].size })}</span>
                     </div>
 
                     <button
                         onClick={handleAddToCart}
                         className="rounded-lg bg-[#BC8A38] px-4 py-2 text-sm font-medium text-white transition-colors hover:bg-[#A6782E] active:bg-[#8F6625]"
                     >
-                        Add to Cart
+                        {t("product.addToCartCard")}
                     </button>
                 </div>
             </div>

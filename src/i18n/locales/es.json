@@ -1,0 +1,181 @@
+{
+  "nav": {
+    "home": "INICIO",
+    "shop": "TIENDA",
+    "about": "NOSOTROS",
+    "contact": "CONTACTO",
+    "collection": "COLECCIÓN",
+    "bulkOrder": "PEDIDO AL POR MAYOR",
+    "myOrders": "Mis pedidos",
+    "logout": "Cerrar sesión",
+    "back": "Atrás"
+  },
+  "hero": {
+    "titleLine1": "Vajilla sostenible",
+    "titleLine2": "para un mañana más verde",
+    "subtitleLine1": "100% natural y biodegradable",
+    "subtitleLine2": "Platos, cuencos y cubiertos hechos de paja de arroz",
+    "shopNow": "Comprar ahora",
+    "bookSample": "Reserva tu kit de muestra"
+  },
+  "policy": {
+    "exchangeTitle": "Política de cambio fácil",
+    "exchangeDesc": "Ofrecemos una política de cambio sin complicaciones",
+    "returnTitle": "Devolución en 7 días",
+    "returnDesc": "Ofrecemos devolución gratuita en 7 días",
+    "supportTitle": "Mejor atención al cliente",
+    "supportDesc": "Ofrecemos atención al cliente 24/7"
+  },
+  "newsletter": {
+    "heading": "Suscríbete ahora y obtén un 20% de descuento",
+    "subtext": "Mantente al día con nuestros últimos productos sostenibles y ofertas.",
+    "placeholder": "Introduce tu correo",
+    "button": "Suscribirse"
+  },
+  "footer": {
+    "description": "Zestraw convierte la paja y la cáscara de arroz de la India en vajilla natural y biodegradable. Opciones sostenibles simples para cada hogar y negocio.",
+    "company": "EMPRESA",
+    "home": "Inicio",
+    "aboutUs": "Sobre nosotros",
+    "delivery": "Entrega",
+    "privacy": "Política de privacidad",
+    "contact": "Contacto",
+    "getInTouch": "CONTÁCTANOS",
+    "copyright": "Copyright 2025@ zestraw.com. Todos los derechos reservados"
+  },
+  "titles": {
+    "bestSeller1": "MÁS",
+    "bestSeller2": "VENDIDOS",
+    "shopOur1": "COMPRA NUESTRA",
+    "shopOur2": "VAJILLA SOSTENIBLE",
+    "ourProducts1": "NUESTROS",
+    "ourProducts2": "PRODUCTOS",
+    "related1": "PRODUCTOS",
+    "related2": "RELACIONADOS",
+    "yourCart1": "TU",
+    "yourCart2": "CARRITO",
+    "cartTotals1": "TOTALES DEL",
+    "cartTotals2": "CARRITO",
+    "delivery1": "INFORMACIÓN DE",
+    "delivery2": "ENTREGA",
+    "payment1": "MÉTODO DE",
+    "payment2": "PAGO",
+    "myOrders1": "MIS",
+    "myOrders2": "PEDIDOS",
+    "about1": "SOBRE",
+    "about2": "NOSOTROS",
+    "whyChoose1": "POR QUÉ",
+    "whyChoose2": "ELEGIRNOS",
+    "contact1": "CONTÁCTA",
+    "contact2": "NOS"
+  },
+  "home": {
+    "bestSellerSubtitle": "Nuestra vajilla ecológica más querida, elegida por clientes de todo el país.",
+    "latestSubtitle": "Vajilla 100% biodegradable hecha de paja de arroz reciclada"
+  },
+  "product": {
+    "setOf": "Juego de {{size}}",
+    "addToCartCard": "Añadir al carrito",
+    "shopNow": "Comprar ahora",
+    "selectSet": "Elegir juego",
+    "quantity": "Cantidad:",
+    "addToCart": "AÑADIR AL CARRITO",
+    "original": "Producto 100% original.",
+    "cod": "El pago contra entrega está disponible para este producto.",
+    "easyReturns": "Devoluciones y cambios fáciles en un plazo de 7 días.",
+    "descriptionTab": "Descripción",
+    "reviewsTab": "Reseñas (122)",
+    "reviewer1": "John Doe",
+    "reviewer2": "Jane Smith",
+    "review1": "¡Excelente producto! Muy recomendado para quienes buscan alternativas sostenibles.",
+    "review2": "Buena calidad, al principio tenía dudas con la talla pero queda perfecto."
+  },
+  "productNavbar": {
+    "shopAll": "Ver todo"
+  },
+  "collection": {
+    "filters": "FILTROS",
+    "categories": "Categorías",
+    "sortRelevant": "Ordenar por: Relevante",
+    "sortLowHigh": "Ordenar por: Menor a mayor",
+    "sortHighLow": "Ordenar por: Mayor a menor",
+    "noProducts": "¡No se encontraron productos!",
+    "tryAdjusting": "Prueba a ajustar tus filtros."
+  },
+  "cart": {
+    "productNotAvailable": "Producto no disponible",
+    "proceedCheckout": "PROCEDER AL PAGO",
+    "emptyCart": "Tu carrito está vacío. Añade algunos artículos para continuar",
+    "subtotal": "Subtotal",
+    "shippingFee": "Gastos de envío",
+    "totalAmount": "Importe total"
+  },
+  "login": {
+    "login": "Iniciar sesión",
+    "signUp": "Registrarse",
+    "name": "Nombre",
+    "email": "Correo electrónico",
+    "password": "Contraseña",
+    "forgotPassword": "¿Olvidaste tu contraseña?",
+    "createAccount": "Crear cuenta",
+    "loginHere": "Inicia sesión aquí",
+    "signIn": "Entrar",
+    "loginSuccess": "Inicio de sesión exitoso"
+  },
+  "placeOrder": {
+    "firstName": "Nombre",
+    "lastName": "Apellido",
+    "email": "Correo electrónico",
+    "street": "Calle",
+    "city": "Ciudad",
+    "state": "Estado",
+    "zipcode": "Código postal",
+    "country": "País",
+    "phone": "Teléfono",
+    "cashOnDelivery": "PAGO CONTRA ENTREGA",
+    "placeOrder": "REALIZAR PEDIDO",
+    "codOnly": "Por ahora solo está disponible el pago contra entrega"
+  },
+  "orders": {
+    "pleaseLogIn": "Inicia sesión",
+    "mustBeLoggedIn": "Debes iniciar sesión para ver tus pedidos.",
+    "noOrders": "No se encontraron pedidos.",
+    "qty": "Cant.:",
+    "size": "Talla:",
+    "orderedOn": "Pedido el:",
+    "payment": "Pago:",
+    "trackOrder": "Seguir pedido",
+    "na": "N/D"
+  },
+  "about": {
+    "heading": "¡Hola, somos Zestraw!",
+    "intro": "Tenemos la misión de transformar el mundo con nuestra vajilla desechable ecológica, para hacer la sostenibilidad deliciosamente simple. ¡Y lo hacemos a lo grande! Al convertir la abundante paja y cáscara de arroz de la India en productos ecológicos increíbles, reducimos residuos, promovemos la sostenibilidad y hacemos que las opciones ecológicas sean accesibles para todos.",
+    "history": "Desde nuestros inicios, hemos trabajado sin descanso para reunir una amplia selección de productos de alta calidad que se adaptan a cada gusto y preferencia. Desde vajilla hasta artículos de uso diario, ofrecemos una amplia colección basada en materiales sostenibles.",
+    "missionTitle": "Nuestra misión",
+    "mission1": "Cada año se queman millones de toneladas de paja de arroz en los campos, ahogando el aire de la India con gases tóxicos y partículas. De hecho, la quema de paja contribuye hasta un 40% de la contaminación del aire de Delhi en las temporadas altas. Esta contaminación está ahogando a la India y le cuesta al país cerca del 9% de su PIB cada año. Y por si fuera poco, el problema de los residuos plásticos de la India es igual de alarmante, hablamos de 9,3 millones de toneladas al año.",
+    "mission2": "Pero no estamos aquí solo para lanzar cifras. Estamos aquí para ser parte de la solución. Al usar paja y cáscara de arroz, materiales que normalmente se queman o desperdician, ayudamos a reducir la contaminación del aire y damos una segunda vida a estos residuos agrícolas.",
+    "qualityTitle": "Garantía de calidad:",
+    "qualityDesc": "Seleccionamos y verificamos meticulosamente cada producto para asegurar que cumpla nuestros estrictos estándares de calidad.",
+    "convenienceTitle": "Comodidad:",
+    "convenienceDesc": "Con nuestra interfaz intuitiva y un proceso de pedido sencillo, comprar nunca ha sido tan fácil.",
+    "serviceTitle": "Atención al cliente excepcional:",
+    "serviceDesc": "Nuestro equipo de profesionales dedicados está aquí para ayudarte en todo momento, tu satisfacción es nuestra máxima prioridad."
+  },
+  "contact": {
+    "ourStore": "Nuestra tienda",
+    "addressLine1": "54709 Willms Station",
+    "addressLine2": "Suite 350, Washington, EE. UU.",
+    "tel": "Tel: (415) 555-0132",
+    "emailLine": "Correo: admin@forever.com"
+  },
+  "search": {
+    "placeholder": "Buscar"
+  },
+  "toast": {
+    "selectSize": "Selecciona la talla del producto",
+    "addedToCart": "Añadido al carrito"
+  },
+  "verify": {
+    "verifying": "Verificando tu pago..."
+  }
+}

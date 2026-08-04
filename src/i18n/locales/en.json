@@ -1,0 +1,181 @@
+{
+  "nav": {
+    "home": "HOME",
+    "shop": "SHOP",
+    "about": "ABOUT",
+    "contact": "CONTACT",
+    "collection": "COLLECTION",
+    "bulkOrder": "BULK ORDER",
+    "myOrders": "My Orders",
+    "logout": "Logout",
+    "back": "Back"
+  },
+  "hero": {
+    "titleLine1": "Sustainable Tableware",
+    "titleLine2": "for a Greener Tomorrow",
+    "subtitleLine1": "100% Natural & Biodegradable",
+    "subtitleLine2": "Plates, Bowls, & Cutlery Made from Rice Straw",
+    "shopNow": "Shop Now",
+    "bookSample": "Book Your Sample Kit"
+  },
+  "policy": {
+    "exchangeTitle": "Easy Exchange Policy",
+    "exchangeDesc": "We offer hassel free Exchange Policy",
+    "returnTitle": "7 Days Return Policy",
+    "returnDesc": "We Provide 7 Days free Return Policy",
+    "supportTitle": "Best Customer Support",
+    "supportDesc": "We provide 24/7 customer support"
+  },
+  "newsletter": {
+    "heading": "Subscribe now and get 20% off",
+    "subtext": "Stay updated with our latest sustainable products and offers.",
+    "placeholder": "Enter Your email",
+    "button": "Subscribe"
+  },
+  "footer": {
+    "description": "Zestraw turns India's rice straw and husk into natural, biodegradable tableware. Sustainable choices made simple for every home and business.",
+    "company": "COMPANY",
+    "home": "Home",
+    "aboutUs": "About us",
+    "delivery": "Delivery",
+    "privacy": "Privacy Policy",
+    "contact": "Contact",
+    "getInTouch": "GET IN TOUCH",
+    "copyright": "Copyright 2025@ zestraw.com. All Rights Reserved"
+  },
+  "titles": {
+    "bestSeller1": "BEST",
+    "bestSeller2": "SELLER",
+    "shopOur1": "SHOP OUR",
+    "shopOur2": "SUSTAINABLE TABLEWARE",
+    "ourProducts1": "OUR",
+    "ourProducts2": "PRODUCTS",
+    "related1": "RELATED",
+    "related2": "PRODUCTS",
+    "yourCart1": "YOUR",
+    "yourCart2": "CART",
+    "cartTotals1": "CART",
+    "cartTotals2": "TOTALS",
+    "delivery1": "DELIVERY",
+    "delivery2": "INFORMATION",
+    "payment1": "PAYMENT",
+    "payment2": "METHOD",
+    "myOrders1": "MY",
+    "myOrders2": "ORDERS",
+    "about1": "ABOUT",
+    "about2": "US",
+    "whyChoose1": "WHY",
+    "whyChoose2": "CHOOSE US",
+    "contact1": "CONTACT",
+    "contact2": "US"
+  },
+  "home": {
+    "bestSellerSubtitle": "Our most loved eco-friendly tableware, chosen by customers across the country.",
+    "latestSubtitle": "100% Biodegradable Tableware Made from Upcycled Rice Straw"
+  },
+  "product": {
+    "setOf": "Set of {{size}}",
+    "addToCartCard": "Add to Cart",
+    "shopNow": "Shop Now",
+    "selectSet": "Select Set",
+    "quantity": "Quantity:",
+    "addToCart": "ADD TO CART",
+    "original": "100% Original Product.",
+    "cod": "Cash on delivery is available on this product.",
+    "easyReturns": "Easy returns and exchange policy within 7 Days.",
+    "descriptionTab": "Description",
+    "reviewsTab": "Reviews (122)",
+    "reviewer1": "John Doe",
+    "reviewer2": "Jane Smith",
+    "review1": "Great product! Highly recommended for anyone looking for sustainable alternatives.",
+    "review2": "Good quality, initially had sizing doubts but it fits perfectly."
+  },
+  "productNavbar": {
+    "shopAll": "Shop All"
+  },
+  "collection": {
+    "filters": "FILTERS",
+    "categories": "Categories",
+    "sortRelevant": "Sort by: Relevant",
+    "sortLowHigh": "Sort by: Low to High",
+    "sortHighLow": "Sort by: High to Low",
+    "noProducts": "No Products Found!",
+    "tryAdjusting": "Try adjusting your filters."
+  },
+  "cart": {
+    "productNotAvailable": "Product not available",
+    "proceedCheckout": "PROCEED TO CHECKOUT",
+    "emptyCart": "Your Cart is empty. Add some items to proceed",
+    "subtotal": "Subtotal",
+    "shippingFee": "Shipping Fee",
+    "totalAmount": "Total Amount"
+  },
+  "login": {
+    "login": "Login",
+    "signUp": "Sign Up",
+    "name": "Name",
+    "email": "E-mail",
+    "password": "Password",
+    "forgotPassword": "Forgot Your Password?",
+    "createAccount": "Create Account",
+    "loginHere": "Login Here",
+    "signIn": "Sign In",
+    "loginSuccess": "Login Successful"
+  },
+  "placeOrder": {
+    "firstName": "First name",
+    "lastName": "Last name",
+    "email": "E-mail address",
+    "street": "Street",
+    "city": "City",
+    "state": "State",
+    "zipcode": "Zipcode",
+    "country": "Country",
+    "phone": "Phone",
+    "cashOnDelivery": "CASH ON DELIVERY",
+    "placeOrder": "PLACE ORDER",
+    "codOnly": "Currently COD is available"
+  },
+  "orders": {
+    "pleaseLogIn": "Please Log In",
+    "mustBeLoggedIn": "You must be logged in to view your placed orders.",
+    "noOrders": "No orders found.",
+    "qty": "Qty:",
+    "size": "Size:",
+    "orderedOn": "Ordered on:",
+    "payment": "Payment:",
+    "trackOrder": "Track Order",
+    "na": "N/A"
+  },
+  "about": {
+    "heading": "Hey, it's us, Zestraw!",
+    "intro": "We're on a mission to shake up the world with our eco-friendly disposable tableware, to make sustainability deliciously simple. And we're doing it with a bang! By turning India's abundant rice straw and husk into awesome, eco-friendly products, we're reducing waste, promoting sustainability, and making eco-friendly choices accessible to all.",
+    "history": "Since our inception, we have worked tirelessly to curate a diverse selection of high quality products that cater to every taste and preference. From tableware to daily essentials, we offer an extensive collection built on sustainable materials.",
+    "missionTitle": "Our Mission",
+    "mission1": "Every year, millions of tonnes of rice straw are burnt in the fields, choking India's air with toxic gases and particulate matter. In fact, parali (rice straw) burning contributes to a staggering 40% of Delhi's air pollution during peak seasons. This air pollution is choking India, costing the country a whopping 9% of its GDP every year. And if that is not enough, India's plastic waste problem is just as alarming, we are talking 9.3 million tonnes annually.",
+    "mission2": "But we're not here to just throw numbers at you. We're here to be part of the solution. By using rice straw and husk, stuff that is usually burnt or wasted, we're helping reduce air pollution and giving this agri waste a second life.",
+    "qualityTitle": "Quality Assurance:",
+    "qualityDesc": "We meticulously select and vet each product to ensure it meets our stringent quality standards.",
+    "convenienceTitle": "Convenience:",
+    "convenienceDesc": "With our user friendly interface and hassle free ordering process, shopping has never been easier.",
+    "serviceTitle": "Exceptional Customer Service:",
+    "serviceDesc": "Our team of dedicated professionals is here to assist you all the way, ensuring your satisfaction is our top priority."
+  },
+  "contact": {
+    "ourStore": "Our Store",
+    "addressLine1": "54709 Willms Station",
+    "addressLine2": "Suite 350, Washington, USA",
+    "tel": "Tel: (415) 555-0132",
+    "emailLine": "Email: admin@forever.com"
+  },
+  "search": {
+    "placeholder": "Search"
+  },
+  "toast": {
+    "selectSize": "Select Product Size",
+    "addedToCart": "Added to cart"
+  },
+  "verify": {
+    "verifying": "Verifying your payment..."
+  }
+}

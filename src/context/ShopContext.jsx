@@ -3,6 +3,7 @@ import { createContext, useEffect, useState } from "react";
 import { toast } from "react-toastify";
 import { useNavigate } from "react-router-dom"
 import axios from 'axios'
+import i18n from "../i18n"
 
 
 export const ShopContext = createContext();
@@ -27,7 +28,7 @@ const ShopContextWrapper = (props) => {
         let cartData = structuredClone(cartItems);
 
         if (!size) {
-            toast.error("Select Product Size");
+            toast.error(i18n.t("toast.selectSize"));
             return;
         }
 
@@ -46,7 +47,7 @@ const ShopContextWrapper = (props) => {
 
         if (accessToken) {
             try {
-                toast.success("Added to cart");
+                toast.success(i18n.t("toast.addedToCart"));
                 await axios.post(`${backendURL}/api/cart/add`, { itemId, size, quantity }, { headers: { accessToken } })
 
             } catch (error) {

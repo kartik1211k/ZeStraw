@@ -2,9 +2,11 @@ import { useContext, useEffect, useState } from "react"
 import { ShopContext } from "../context/ShopContext.jsx"
 import Title from "./Title.jsx";
 import ProductItem from "./ProductItem.jsx";
+import { useTranslation } from "react-i18next";
 
 const BestSeller = () => {
 
+    const { t } = useTranslation();
     const { products } = useContext(ShopContext)
 
     const [bestSeller, setBestSeller] = useState([]);
@@ -23,9 +25,9 @@ const BestSeller = () => {
     return (
         <div className="my-10">
             <div className="text-center text-3xl py-8">
-                <Title text1={"BEST"} text2={"SELLER"} />
+                <Title text1={t("titles.bestSeller1")} text2={t("titles.bestSeller2")} />
                 <p className="w-3/4 m-auto text-xs sm:text-sm md:text-base text-gray-600">
-                    Lorem ipsum dolor sit amet, consectetur adipisicing elit.{" "}
+                    {t("home.bestSellerSubtitle")}
                 </p>
             </div>
 

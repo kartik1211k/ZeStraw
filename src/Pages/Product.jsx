@@ -6,9 +6,11 @@ import { ShopContext } from "../context/ShopContext";
 import { assets } from "../assets/assets";
 import RelatedProducts from "../components/RelatedProducts"
 import ProductNavbar from "../components/ProductNavbar";
+import { useTranslation } from "react-i18next";
 
 const Product = () => {
 
+    const { t } = useTranslation();
     const { productId } = useParams();
     const { products, currency, addToCart } = useContext(ShopContext);
     const [productData, setProductData] = useState(false);
@@ -85,7 +87,7 @@ const Product = () => {
                         </div>
                         <p className="mt-5 text-gray-500 md:w-4/5">{productData.mainDescription.first}</p>
                         <div className="flex flex-col gap-4  my-8">
-                            <p>Select Set</p>
+                            <p>{t("product.selectSet")}</p>
                             <div className="flex gap-2">
                                 {productData.sizes.map((item, index) => (
                                     <button onClick={() => setSet(item.size)} className={`border py-2 px-4 bg-gray-100 ${item.size === set ? 'border-orange-500' : ''}`} key={index} >{item.size}</button>
@@ -95,7 +97,7 @@ const Product = () => {
                         </div>
 
                         <div className="flex items-center gap-4 my-6">
-                            <p>Quantity:</p>
+                            <p>{t("product.quantity")}</p>
                             <div className="flex items-center border border-gray-300 rounded overflow-hidden">
                                 <button
                                     onClick={() => setQuantity(prev => prev > 1 ? prev - 1 : 1)}
@@ -108,12 +110,12 @@ const Product = () => {
                                 >+</button>
                             </div>
                         </div>
-                        <button onClick={() => addToCart(productData._id, set, quantity)} className="bg-black text-white px-8 py-3 text-sm active:bg-gray-700">ADD TO CART</button>
+                        <button onClick={() => addToCart(productData._id, set, quantity)} className="bg-black text-white px-8 py-3 text-sm active:bg-gray-700">{t("product.addToCart")}</button>
                         <hr className="mt-8 sm:w-4/5" />
                         <div className="text-sm text-gray-500 mt-5 flex flex-col gap-1 ">
-                            <p>100% Original Product.</p>
-                            <p>Cash on delivery is available on this product.</p>
-                            <p>Easy returns and exchange policy within 7 Days.</p>
+                            <p>{t("product.original")}</p>
+                            <p>{t("product.cod")}</p>
+                            <p>{t("product.easyReturns")}</p>
                         </div>
                     </div>
                 </div>
@@ -124,13 +126,13 @@ const Product = () => {
                             onClick={() => setActiveTab('description')}
                             className={`px-5 py-3 text-sm transition-colors ${activeTab === 'description' ? 'font-bold text-black border-b-2 border-black' : 'text-gray-500 hover:text-black'}`}
                         >
-                            Description
+                            {t("product.descriptionTab")}
                         </button>
                         <button
                             onClick={() => setActiveTab('reviews')}
                             className={`px-5 py-3 text-sm transition-colors ${activeTab === 'reviews' ? 'font-bold text-black border-b-2 border-black' : 'text-gray-500 hover:text-black'}`}
                         >
-                            Reviews (122)
+                            {t("product.reviewsTab")}
                         </button>
                     </div>
                     <div className="flex flex-col gap-6 px-6 py-8 text-sm text-gray-600 leading-relaxed bg-[#fdfaf5] rounded-b-lg min-h-[150px]">
@@ -148,11 +150,11 @@ const Product = () => {
                             </>
                         ) : (
                             <div className="flex flex-col gap-4">
-                                <p><strong>John Doe</strong> - <span className="text-yellow-500">★★★★★</span></p>
-                                <p>Great product! Highly recommended for anyone looking for sustainable alternatives.</p>
+                                <p><strong>{t("product.reviewer1")}</strong> <span className="text-yellow-500">★★★★★</span></p>
+                                <p>{t("product.review1")}</p>
                                 <hr className="border-gray-200" />
-                                <p><strong>Jane Smith</strong> - <span className="text-yellow-500">★★★★☆</span></p>
-                                <p>Good quality, initially had sizing doubts but it fits perfectly.</p>
+                                <p><strong>{t("product.reviewer2")}</strong> <span className="text-yellow-500">★★★★☆</span></p>
+                                <p>{t("product.review2")}</p>
                             </div>
                         )}
                     </div>

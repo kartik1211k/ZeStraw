@@ -4,9 +4,11 @@ import { ShopContext } from '../context/ShopContext'
 import { useSearchParams } from 'react-router-dom'
 import axios from 'axios'
 import { toast } from 'react-toastify'
+import { useTranslation } from 'react-i18next'
 
 const Verify = () => {
 
+    const { t } = useTranslation()
     const { navigate, accessToken, setCartItems, backendURL } = useContext(ShopContext)
     const [searchParams, setSearchParams] = useSearchParams()
 
@@ -48,7 +50,7 @@ const Verify = () => {
     }, [accessToken])
 
     return (
-        <div>Verify</div>
+        <div className="py-20 text-center text-gray-600">{t("verify.verifying")}</div>
     )
 }
 
