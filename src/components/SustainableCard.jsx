@@ -1,8 +1,10 @@
 import { useContext } from 'react';
 import { ShopContext } from '../context/ShopContext';
 import { Link } from 'react-router-dom';
+import { useTranslation } from 'react-i18next';
 
 const SustainableCard = ({image, name, category, to }) => {
+    const { t } = useTranslation();
     return (
         <Link className="group block overflow-hidden rounded-[10px] bg-[#fdfaf5] shadow-md hover:shadow-lg transition-all duration-300 border border-transparent" to={to}>
             <div className="relative overflow-hidden">
@@ -30,7 +32,7 @@ const SustainableCard = ({image, name, category, to }) => {
 
                 {/* Shop Now Button */}
                 <button className="mt-2 w-fit bg-[#dda15e] text-white px-4 py-2 rounded shadow-sm text-sm font-bold flex items-center gap-1 group-hover:bg-[#bc8a4f] transition-colors">
-                    Shop Now <span className="text-lg leading-none pb-0.5">›</span>
+                    {t("product.shopNow")} <span className="text-lg leading-none pb-0.5">›</span>
                 </button>
             </div>
         </Link>

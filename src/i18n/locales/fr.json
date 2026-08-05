@@ -1,0 +1,181 @@
+{
+  "nav": {
+    "home": "ACCUEIL",
+    "shop": "BOUTIQUE",
+    "about": "À PROPOS",
+    "contact": "CONTACT",
+    "collection": "COLLECTION",
+    "bulkOrder": "COMMANDE EN GROS",
+    "myOrders": "Mes commandes",
+    "logout": "Déconnexion",
+    "back": "Retour"
+  },
+  "hero": {
+    "titleLine1": "Vaisselle durable",
+    "titleLine2": "pour un avenir plus vert",
+    "subtitleLine1": "100% naturelle et biodégradable",
+    "subtitleLine2": "Assiettes, bols et couverts en paille de riz",
+    "shopNow": "Acheter maintenant",
+    "bookSample": "Réservez votre kit d'échantillon"
+  },
+  "policy": {
+    "exchangeTitle": "Politique d'échange facile",
+    "exchangeDesc": "Nous proposons une politique d'échange sans souci",
+    "returnTitle": "Retour sous 7 jours",
+    "returnDesc": "Nous offrons un retour gratuit sous 7 jours",
+    "supportTitle": "Meilleur service client",
+    "supportDesc": "Nous offrons un service client 24/7"
+  },
+  "newsletter": {
+    "heading": "Abonnez-vous et obtenez 20% de réduction",
+    "subtext": "Restez informé de nos derniers produits durables et de nos offres.",
+    "placeholder": "Entrez votre courriel",
+    "button": "S'abonner"
+  },
+  "footer": {
+    "description": "Zestraw transforme la paille et la balle de riz de l'Inde en vaisselle naturelle et biodégradable. Des choix durables simplifiés pour chaque foyer et entreprise.",
+    "company": "ENTREPRISE",
+    "home": "Accueil",
+    "aboutUs": "À propos",
+    "delivery": "Livraison",
+    "privacy": "Politique de confidentialité",
+    "contact": "Contact",
+    "getInTouch": "NOUS CONTACTER",
+    "copyright": "Copyright 2025@ zestraw.com. Tous droits réservés"
+  },
+  "titles": {
+    "bestSeller1": "MEILLEURES",
+    "bestSeller2": "VENTES",
+    "shopOur1": "DÉCOUVREZ NOTRE",
+    "shopOur2": "VAISSELLE DURABLE",
+    "ourProducts1": "NOS",
+    "ourProducts2": "PRODUITS",
+    "related1": "PRODUITS",
+    "related2": "SIMILAIRES",
+    "yourCart1": "VOTRE",
+    "yourCart2": "PANIER",
+    "cartTotals1": "TOTAUX DU",
+    "cartTotals2": "PANIER",
+    "delivery1": "INFORMATIONS DE",
+    "delivery2": "LIVRAISON",
+    "payment1": "MODE DE",
+    "payment2": "PAIEMENT",
+    "myOrders1": "MES",
+    "myOrders2": "COMMANDES",
+    "about1": "À",
+    "about2": "PROPOS",
+    "whyChoose1": "POURQUOI NOUS",
+    "whyChoose2": "CHOISIR",
+    "contact1": "NOUS",
+    "contact2": "CONTACTER"
+  },
+  "home": {
+    "bestSellerSubtitle": "Notre vaisselle écologique la plus appréciée, choisie par des clients dans tout le pays.",
+    "latestSubtitle": "Vaisselle 100% biodégradable fabriquée à partir de paille de riz recyclée"
+  },
+  "product": {
+    "setOf": "Lot de {{size}}",
+    "addToCartCard": "Ajouter au panier",
+    "shopNow": "Acheter maintenant",
+    "selectSet": "Choisir le lot",
+    "quantity": "Quantité :",
+    "addToCart": "AJOUTER AU PANIER",
+    "original": "Produit 100% original.",
+    "cod": "Le paiement à la livraison est disponible pour ce produit.",
+    "easyReturns": "Retours et échanges faciles sous 7 jours.",
+    "descriptionTab": "Description",
+    "reviewsTab": "Avis (122)",
+    "reviewer1": "John Doe",
+    "reviewer2": "Jane Smith",
+    "review1": "Excellent produit ! Vivement recommandé à toute personne cherchant des alternatives durables.",
+    "review2": "Bonne qualité, j'avais des doutes sur la taille au début mais il convient parfaitement."
+  },
+  "productNavbar": {
+    "shopAll": "Tout voir"
+  },
+  "collection": {
+    "filters": "FILTRES",
+    "categories": "Catégories",
+    "sortRelevant": "Trier par : Pertinence",
+    "sortLowHigh": "Trier par : Prix croissant",
+    "sortHighLow": "Trier par : Prix décroissant",
+    "noProducts": "Aucun produit trouvé !",
+    "tryAdjusting": "Essayez d'ajuster vos filtres."
+  },
+  "cart": {
+    "productNotAvailable": "Produit non disponible",
+    "proceedCheckout": "PASSER À LA CAISSE",
+    "emptyCart": "Votre panier est vide. Ajoutez des articles pour continuer",
+    "subtotal": "Sous-total",
+    "shippingFee": "Frais de livraison",
+    "totalAmount": "Montant total"
+  },
+  "login": {
+    "login": "Connexion",
+    "signUp": "Inscription",
+    "name": "Nom",
+    "email": "Courriel",
+    "password": "Mot de passe",
+    "forgotPassword": "Mot de passe oublié ?",
+    "createAccount": "Créer un compte",
+    "loginHere": "Se connecter ici",
+    "signIn": "Se connecter",
+    "loginSuccess": "Connexion réussie"
+  },
+  "placeOrder": {
+    "firstName": "Prénom",
+    "lastName": "Nom",
+    "email": "Adresse courriel",
+    "street": "Rue",
+    "city": "Ville",
+    "state": "Région",
+    "zipcode": "Code postal",
+    "country": "Pays",
+    "phone": "Téléphone",
+    "cashOnDelivery": "PAIEMENT À LA LIVRAISON",
+    "placeOrder": "PASSER LA COMMANDE",
+    "codOnly": "Pour l'instant, seul le paiement à la livraison est disponible"
+  },
+  "orders": {
+    "pleaseLogIn": "Veuillez vous connecter",
+    "mustBeLoggedIn": "Vous devez être connecté pour voir vos commandes.",
+    "noOrders": "Aucune commande trouvée.",
+    "qty": "Qté :",
+    "size": "Taille :",
+    "orderedOn": "Commandé le :",
+    "payment": "Paiement :",
+    "trackOrder": "Suivre la commande",
+    "na": "N/D"
+  },
+  "about": {
+    "heading": "Bonjour, c'est nous, Zestraw !",
+    "intro": "Notre mission est de bousculer le monde avec notre vaisselle jetable écologique, pour rendre la durabilité délicieusement simple. Et nous le faisons avec panache ! En transformant l'abondante paille et balle de riz de l'Inde en produits écologiques formidables, nous réduisons les déchets, favorisons la durabilité et rendons les choix écologiques accessibles à tous.",
+    "history": "Depuis nos débuts, nous avons travaillé sans relâche pour proposer une sélection variée de produits de haute qualité adaptés à tous les goûts. De la vaisselle aux essentiels du quotidien, nous offrons une large collection fondée sur des matériaux durables.",
+    "missionTitle": "Notre mission",
+    "mission1": "Chaque année, des millions de tonnes de paille de riz sont brûlées dans les champs, saturant l'air de l'Inde de gaz toxiques et de particules. En fait, le brûlage de la paille contribue jusqu'à 40% de la pollution de l'air de Delhi en haute saison. Cette pollution étouffe l'Inde et coûte au pays près de 9% de son PIB chaque année. Et comme si cela ne suffisait pas, le problème des déchets plastiques de l'Inde est tout aussi alarmant, on parle de 9,3 millions de tonnes par an.",
+    "mission2": "Mais nous ne sommes pas là seulement pour vous lancer des chiffres. Nous sommes là pour faire partie de la solution. En utilisant la paille et la balle de riz, des matières habituellement brûlées ou gaspillées, nous aidons à réduire la pollution de l'air et donnons une seconde vie à ces déchets agricoles.",
+    "qualityTitle": "Garantie de qualité :",
+    "qualityDesc": "Nous sélectionnons et vérifions minutieusement chaque produit pour qu'il réponde à nos normes de qualité strictes.",
+    "convenienceTitle": "Praticité :",
+    "convenienceDesc": "Avec notre interface intuitive et notre processus de commande simple, faire ses achats n'a jamais été aussi facile.",
+    "serviceTitle": "Service client exceptionnel :",
+    "serviceDesc": "Notre équipe de professionnels dévoués est là pour vous accompagner à chaque étape, votre satisfaction est notre priorité absolue."
+  },
+  "contact": {
+    "ourStore": "Notre boutique",
+    "addressLine1": "54709 Willms Station",
+    "addressLine2": "Suite 350, Washington, États-Unis",
+    "tel": "Tél : (415) 555-0132",
+    "emailLine": "Courriel : admin@forever.com"
+  },
+  "search": {
+    "placeholder": "Rechercher"
+  },
+  "toast": {
+    "selectSize": "Sélectionnez la taille du produit",
+    "addedToCart": "Ajouté au panier"
+  },
+  "verify": {
+    "verifying": "Vérification de votre paiement..."
+  }
+}

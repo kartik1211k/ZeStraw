@@ -4,9 +4,11 @@ import Title from "../components/Title"
 import { assets } from "../assets/assets"
 import CartTotal from "../components/CartTotal"
 import { toast } from "react-toastify"
+import { useTranslation } from "react-i18next"
 
 function Cart() {
 
+  const { t } = useTranslation();
   const { products, currency, cartItems, updateQuantity, navigate, getCartAmount } = useContext(ShopContext);
 
   const [cartData, setCartData] = useState([]);
@@ -32,7 +34,7 @@ function Cart() {
   return (
     <div className="pt-14">
       <div className="text-2xl mb-3">
-        <Title text1={"YOUR"} text2={"CART"} />
+        <Title text1={t("titles.yourCart1")} text2={t("titles.yourCart2")} />
       </div>
       <div>
         {
@@ -57,7 +59,7 @@ function Cart() {
                     </>
                     // {/* Graceful fallback */}
                   ) : (
-                    <p>Product not available</p>
+                    <p>{t("cart.productNotAvailable")}</p>
                   )
                   }
                 </div>
@@ -89,10 +91,10 @@ function Cart() {
           <div className="w-full text-end">
             <button onClick={
               () => getCartAmount() > 0 ? navigate('/placeorder')
-                : toast.error("Your Cart is empty. Add some items to proceed")}
+                : toast.error(t("cart.emptyCart"))}
               className="bg-black text-white text-sm my-8 px-8 py-3"
             >
-              PROCEED TO CHECKOUT
+              {t("cart.proceedCheckout")}
             </button>
           </div>
         </div>

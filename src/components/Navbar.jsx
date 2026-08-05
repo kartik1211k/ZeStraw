@@ -4,8 +4,11 @@ import { assets } from "../assets/assets.js";
 import { Link, NavLink } from "react-router-dom";
 import { ShopContext } from "../context/ShopContext.jsx";
 import { useLocation } from 'react-router-dom';
+import { useTranslation } from "react-i18next";
+import LanguageSwitcher from "./LanguageSwitcher.jsx";
 
 const Navbar = () => {
+  const { t } = useTranslation();
   const [visible, setVisible] = useState(false);
   const location = useLocation(); // Get the current location
   // Check if the current path is "/collection"
@@ -29,24 +32,26 @@ const Navbar = () => {
 
       <ul className="hidden sm:flex gap-5 text-base text-gray-700">
         <NavLink to="/" className="flex flex-col items-center gap-1">
-          <p>HOME</p>
+          <p>{t("nav.home")}</p>
           <hr className="w-2/4 border-none h-[1.5px] bg-gray-700 hidden" />
         </NavLink>
         <NavLink to="/collection" className="flex flex-col items-center gap-1">
-          <p>SHOP</p>
+          <p>{t("nav.shop")}</p>
           <hr className="w-2/4 border-none h-[1.5px] bg-gray-700 hidden" />
         </NavLink>
         <NavLink to="/about" className="flex flex-col items-center gap-1">
-          <p>ABOUT</p>
+          <p>{t("nav.about")}</p>
           <hr className="w-2/4 border-none h-[1.5px] bg-gray-700 hidden" />
         </NavLink>
         <NavLink to="/contact" className="flex flex-col items-center gap-1">
-          <p>CONTACT</p>
+          <p>{t("nav.contact")}</p>
           <hr className="w-2/4 border-none h-[1.5px] bg-gray-700  hidden" />
         </NavLink>
       </ul>
       {/* Right corner side of navbar */}
       <div className="flex items-center gap-6">
+
+        <LanguageSwitcher />
 
         <div>
           {/* Conditionally render the icon based on the path */}
@@ -61,7 +66,7 @@ const Navbar = () => {
         </div>
 
         <NavLink to="/contact" className="flex flex-col items-center gap-1 group">
-          <p className="bg-[#1a5d1a] text-white px-4 py-2 rounded-full text-[10px]  sm:text-xs font-medium cursor-pointer hover:bg-[#144514] transition-colors text-center">BULK ORDER</p>
+          <p className="bg-[#1a5d1a] text-white px-4 py-2 rounded-full text-[10px]  sm:text-xs font-medium cursor-pointer hover:bg-[#144514] transition-colors text-center">{t("nav.bulkOrder")}</p>
         </NavLink>
 
         <div className="group relative">
@@ -82,14 +87,14 @@ const Navbar = () => {
                   onClick={() => navigate('/orders')}
                   className="cursor-pointer hover:text-[#005f56] transition-colors py-1 hover:pl-1 font-medium"
                 >
-                  My Orders
+                  {t("nav.myOrders")}
                 </p>
                 <hr className="border-gray-100" />
                 <p
                   onClick={logout}
                   className="cursor-pointer hover:text-red-500 transition-colors py-1 hover:pl-1 font-medium"
                 >
-                  Logout
+                  {t("nav.logout")}
                 </p>
               </div>
             </div>
@@ -121,35 +126,35 @@ const Navbar = () => {
             className="flex items-center gap-4 p-3 cursor-pointer"
           >
             <img className="h-4 rotate-180" src={assets.dropdown_icon} alt="" />
-            <p>Back</p>
+            <p>{t("nav.back")}</p>
           </div>
           <NavLink
             onClick={() => setVisible(false)}
             className="py-2 pl-6 border"
             to="/"
           >
-            HOME
+            {t("nav.home")}
           </NavLink>
           <NavLink
             onClick={() => setVisible(false)}
             className="py-2 pl-6 border"
             to="/collection"
           >
-            COLLECTION
+            {t("nav.collection")}
           </NavLink>
           <NavLink
             onClick={() => setVisible(false)}
             className="py-2 pl-6 border"
             to="/about"
           >
-            ABOUT
+            {t("nav.about")}
           </NavLink>
           <NavLink
             onClick={() => setVisible(false)}
             className="py-2 pl-6 border"
             to="/contact"
           >
-            CONTACT
+            {t("nav.contact")}
           </NavLink>
         </div>
       </div>

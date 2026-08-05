@@ -5,9 +5,11 @@ import Title from "../components/Title"
 import { ShopContext } from "../context/ShopContext";
 import { toast } from "react-toastify";
 import axios from "axios";
+import { useTranslation } from "react-i18next";
 
 function PlaceOrder() {
 
+    const { t } = useTranslation();
     const [payMethod, setPayMethod] = useState('COD');  // Initial state is 'COD'
     const { navigate, getCartAmount, cartItems, setCartItems, backendURL, accessToken, delivery_fee, products } = useContext(ShopContext)
 
@@ -107,23 +109,23 @@ function PlaceOrder() {
             {/* Left side of Page */}
             <div className="flex flex-col gap-6 w-full md:max-w-[480px]">
                 <div className="text-xl sm:text-2xl my-3">
-                    <Title text1={"DELIVERY"} text2={"INFORMATION"} />
+                    <Title text1={t("titles.delivery1")} text2={t("titles.delivery2")} />
                 </div>
                 <div className="flex gap-3">
-                    <input required onChange={onchangeHandler} name="firstName" value={formData.firstName} className="border border-gray-300 rounded-md py-2 px-3.5 w-full focus:outline-none focus:ring-1 focus:ring-green-500" type="text" placeholder="First name" />
-                    <input required onChange={onchangeHandler} name="lastName" value={formData.lastName} className="border border-gray-300 rounded-md py-2 px-3.5 w-full focus:outline-none focus:ring-1 focus:ring-green-500" type="text" placeholder="Last name" />
+                    <input required onChange={onchangeHandler} name="firstName" value={formData.firstName} className="border border-gray-300 rounded-md py-2 px-3.5 w-full focus:outline-none focus:ring-1 focus:ring-green-500" type="text" placeholder={t("placeOrder.firstName")} />
+                    <input required onChange={onchangeHandler} name="lastName" value={formData.lastName} className="border border-gray-300 rounded-md py-2 px-3.5 w-full focus:outline-none focus:ring-1 focus:ring-green-500" type="text" placeholder={t("placeOrder.lastName")} />
                 </div>
-                <input required onChange={onchangeHandler} name="email" value={formData.email} className="border border-gray-300 rounded-md py-2 px-3.5 w-full focus:outline-none focus:ring-1 focus:ring-green-500" type="email" placeholder="E-mail address" />
-                <input required onChange={onchangeHandler} name="street" value={formData.street} className="border border-gray-300 rounded-md py-2 px-3.5 w-full focus:outline-none focus:ring-1 focus:ring-green-500" type="text" placeholder="Street" />
+                <input required onChange={onchangeHandler} name="email" value={formData.email} className="border border-gray-300 rounded-md py-2 px-3.5 w-full focus:outline-none focus:ring-1 focus:ring-green-500" type="email" placeholder={t("placeOrder.email")} />
+                <input required onChange={onchangeHandler} name="street" value={formData.street} className="border border-gray-300 rounded-md py-2 px-3.5 w-full focus:outline-none focus:ring-1 focus:ring-green-500" type="text" placeholder={t("placeOrder.street")} />
                 <div className="flex gap-3">
-                    <input required onChange={onchangeHandler} name="city" value={formData.city} className="border border-gray-300 rounded-md py-2 px-3.5 w-full focus:outline-none focus:ring-1 focus:ring-green-500" type="text" placeholder="City" />
-                    <input required onChange={onchangeHandler} name="state" value={formData.state} className="border border-gray-300 rounded-md py-2 px-3.5 w-full focus:outline-none focus:ring-1 focus:ring-green-500" type="text" placeholder="State" />
+                    <input required onChange={onchangeHandler} name="city" value={formData.city} className="border border-gray-300 rounded-md py-2 px-3.5 w-full focus:outline-none focus:ring-1 focus:ring-green-500" type="text" placeholder={t("placeOrder.city")} />
+                    <input required onChange={onchangeHandler} name="state" value={formData.state} className="border border-gray-300 rounded-md py-2 px-3.5 w-full focus:outline-none focus:ring-1 focus:ring-green-500" type="text" placeholder={t("placeOrder.state")} />
                 </div>
                 <div className="flex gap-3">
-                    <input required onChange={onchangeHandler} name="zipcode" value={formData.zipcode} className="border border-gray-300 rounded-md py-2 px-3.5 w-full focus:outline-none focus:ring-1 focus:ring-green-500" type="number" placeholder="Zipcode" />
-                    <input required onChange={onchangeHandler} name="country" value={formData.country} className="border border-gray-300 rounded-md py-2 px-3.5 w-full focus:outline-none focus:ring-1 focus:ring-green-500" type="text" placeholder="Country" />
+                    <input required onChange={onchangeHandler} name="zipcode" value={formData.zipcode} className="border border-gray-300 rounded-md py-2 px-3.5 w-full focus:outline-none focus:ring-1 focus:ring-green-500" type="number" placeholder={t("placeOrder.zipcode")} />
+                    <input required onChange={onchangeHandler} name="country" value={formData.country} className="border border-gray-300 rounded-md py-2 px-3.5 w-full focus:outline-none focus:ring-1 focus:ring-green-500" type="text" placeholder={t("placeOrder.country")} />
                 </div>
-                <input required onChange={onchangeHandler} name="phone" value={formData.phone} className="border border-gray-300 rounded-md py-2 px-3.5 w-full focus:outline-none focus:ring-1 focus:ring-green-500" type="number" placeholder="Phone" />
+                <input required onChange={onchangeHandler} name="phone" value={formData.phone} className="border border-gray-300 rounded-md py-2 px-3.5 w-full focus:outline-none focus:ring-1 focus:ring-green-500" type="number" placeholder={t("placeOrder.phone")} />
             </div>
 
             {/* Right side of page */}
@@ -133,28 +135,28 @@ function PlaceOrder() {
                 </div>
 
                 <div className="mt-12">
-                    <Title text1={"PAYMENT"} text2={"METHOD"} />
+                    <Title text1={t("titles.payment1")} text2={t("titles.payment2")} />
                     {/* Payment Method Selection */}
                     <div className="flex gap-4 flex-col lg:flex-row mt-4">
                         {/* Stripe Option */}
-                        <div onClick={() => { setPayMethod('stripe'); toast.info("Currently COD is available") }} className={`flex items-center gap-3 border p-3 px-4 cursor-pointer rounded-md hover:bg-gray-50 transition-all ${payMethod === 'stripe' ? 'border-green-500 bg-green-50' : 'border-gray-200'}`}>
+                        <div onClick={() => { setPayMethod('stripe'); toast.info(t("placeOrder.codOnly")) }} className={`flex items-center gap-3 border p-3 px-4 cursor-pointer rounded-md hover:bg-gray-50 transition-all ${payMethod === 'stripe' ? 'border-green-500 bg-green-50' : 'border-gray-200'}`}>
                             <p className={`min-w-3.5 h-3.5 border rounded-full ${payMethod === 'stripe' ? 'bg-green-500 border-green-500' : ''}`}></p>
                             <img className="h-5 mx-4" src={assets.stripe_logo} alt="Stripe" />
                         </div>
                         {/* Razorpay Option */}
-                        <div onClick={() => { setPayMethod('razorpay'); toast.info("Currently COD is available") }} className={`flex items-center gap-3 border p-3 px-4 cursor-pointer rounded-md hover:bg-gray-50 transition-all ${payMethod === 'razorpay' ? 'border-green-500 bg-green-50' : 'border-gray-200'}`}>
+                        <div onClick={() => { setPayMethod('razorpay'); toast.info(t("placeOrder.codOnly")) }} className={`flex items-center gap-3 border p-3 px-4 cursor-pointer rounded-md hover:bg-gray-50 transition-all ${payMethod === 'razorpay' ? 'border-green-500 bg-green-50' : 'border-gray-200'}`}>
                             <p className={`min-w-3.5 h-3.5 border rounded-full ${payMethod === 'razorpay' ? 'bg-green-500 border-green-500' : ''}`}></p>
                             <img className="h-5 mx-4" src={assets.razorpay_logo} alt="Razorpay" />
                         </div>
                         {/* COD Option */}
                         <div onClick={() => setPayMethod('COD')} className={`flex items-center gap-3 border p-3 px-4 cursor-pointer rounded-md hover:bg-gray-50 transition-all ${payMethod === 'COD' ? 'border-green-500 bg-green-50' : 'border-gray-200'}`}>
                             <p className={`min-w-3.5 h-3.5 border rounded-full ${payMethod === 'COD' ? 'bg-green-500 border-green-500' : ''}`}></p>
-                            <p className="text-gray-700 text-sm font-medium mx-4">CASH ON DELIVERY</p>
+                            <p className="text-gray-700 text-sm font-medium mx-4">{t("placeOrder.cashOnDelivery")}</p>
                         </div>
                     </div>
 
                     <div className="w-full text-end mt-8 ">
-                        <button type="submit" className="bg-[#1a5d1a] hover:bg-[#144514] transition-colors text-white px-16 py-3 text-sm rounded-sm font-medium w-full sm:w-auto">PLACE ORDER</button>
+                        <button type="submit" className="bg-[#1a5d1a] hover:bg-[#144514] transition-colors text-white px-16 py-3 text-sm rounded-sm font-medium w-full sm:w-auto">{t("placeOrder.placeOrder")}</button>
                     </div>
                 </div>
             </div>

@@ -4,9 +4,11 @@ import { useContext, useEffect, useState } from "react"
 import { ShopContext } from "../context/ShopContext"
 import Title from "../components/Title";
 import ProductItem from "./ProductItem";
+import { useTranslation } from "react-i18next";
 
 const RelatedProducts = ({ category }) => {
 
+    const { t } = useTranslation();
     const { products } = useContext(ShopContext);
     const [related, setRelated] = useState([]);
 
@@ -25,7 +27,7 @@ const RelatedProducts = ({ category }) => {
     return (
         <div className="my-24">
             <div className="text-center text-3xl py-2">
-                <Title text1={"RELATED"} text2={"PRODUCTS"} />
+                <Title text1={t("titles.related1")} text2={t("titles.related2")} />
             </div>
             <div className="grid grid-cols-1sm:grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-4 gap-y-6">
                 {
